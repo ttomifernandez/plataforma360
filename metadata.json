@@ -1,0 +1,5 @@
+{
+  "name": "Agro 360",
+  "description": "Plataforma integral de monitoreo agrícola con análisis satelital y reportes de campo.",
+  "requestFramePermissions": ["geolocation"]
+}
